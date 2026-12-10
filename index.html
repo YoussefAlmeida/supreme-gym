@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Supreme Gym | Academia no Conceição, Feira de Santana</title>
 <meta name="claude:search" content="Landing page de uma academia de bairro em Feira de Santana com modalidades em carrossel, planos, equipe, Instagram, eventos, mapa e botões de WhatsApp. Visual escuro azul-marinho com verde-limão, títulos grandes em caixa alta e animações de rolagem. Site de academia focado em matrícula.">
-<meta name="description" content="Musculação, pilates, ritbox, funcional, boxe, fitdance e jump num lugar só. Conceição, Feira de Santana. Aberta das 5h10 às 22h. Fale com a recepção no WhatsApp.">
+<meta name="description" content="Musculação, pilates, ritbox, funcional, boxe, fitdance e jump num lugar só. Conceição, Feira de Santana. Aberta das 5h10 às 22h. Musculação a partir de R$79,90/mês. Agende sua aula grátis.">
 <meta name="theme-color" content="#111327">
 <link rel="canonical" href="https://supreme-gym.vercel.app/">
 <meta property="og:type" content="website">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Supreme Gym Academia">
 <meta property="og:url" content="https://supreme-gym.vercel.app/">
 <meta property="og:title" content="Supreme Gym | A maior estrutura do bairro">
-<meta property="og:description" content="7 modalidades num lugar só, no Conceição, Feira de Santana. Aberta das 5h10 às 22h.">
+<meta property="og:description" content="7 modalidades num lugar só, no Conceição. Musculação a partir de R$79,90/mês e primeira aula grátis.">
 <meta property="og:image" content="https://supreme-gym.vercel.app/og.jpg?v=3">
 <meta property="og:image:secure_url" content="https://supreme-gym.vercel.app/og.jpg?v=3">
 <meta property="og:image:type" content="image/jpeg">
@@ -71,7 +71,15 @@
   { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:00", "closes": "12:00" },
   { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "08:00", "closes": "12:00" }
  ],
- "sameAs": ["https://www.instagram.com/ssupremegym/"]
+ "sameAs": ["https://www.instagram.com/ssupremegym/"],
+ "priceRange": "R$79,90 a R$300 por mês",
+ "makesOffer": [
+  {"@type":"Offer","name":"Musculação mensal","price":"99.90","priceCurrency":"BRL"},
+  {"@type":"Offer","name":"Musculação anual (por mês)","price":"79.90","priceCurrency":"BRL"},
+  {"@type":"Offer","name":"Completo mensal","price":"139.90","priceCurrency":"BRL"},
+  {"@type":"Offer","name":"Completo anual (por mês)","price":"119.90","priceCurrency":"BRL"},
+  {"@type":"Offer","name":"Pilates 2x na semana","price":"170","priceCurrency":"BRL"}
+ ]
 }
 </script>
 </head>
@@ -92,7 +100,7 @@
       <a href="#eventos">Eventos</a>
       <a href="#local">Localização</a>
     </nav>
-    <a href="#" data-wa="experimental" class="btn btn-primary btn-desk" target="_blank" rel="noopener">Quero começar</a>
+    <a href="#" data-wa="experimental" class="btn btn-primary btn-desk" target="_blank" rel="noopener">Agendar aula grátis</a>
     <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -104,7 +112,7 @@
   <a href="#instagram">Instagram</a>
   <a href="#eventos">Eventos</a>
   <a href="#local">Localização</a>
-  <a href="#" data-wa="experimental" class="btn btn-primary" target="_blank" rel="noopener">Quero começar a treinar</a>
+  <a href="#" data-wa="experimental" class="btn btn-primary" target="_blank" rel="noopener">Agendar aula grátis</a>
 </div>
 
 <main id="topo">
@@ -123,18 +131,18 @@
       <span class="line"><span class="outline">estrutura</span></span>
       <span class="line"><span class="accent">do bairro.</span></span>
     </h1>
-    <p class="hero-sub">Musculação, pilates, ritbox, funcional, boxe, fitdance e jump <strong>num lugar só.</strong><br>Aberta das 5h10 às 22h, pra caber na sua rotina.</p>
+    <p class="hero-sub">Musculação, pilates, ritbox, funcional, boxe, fitdance e jump <strong>num lugar só.</strong><br>Aberta das 5h10 às 22h, e a primeira aula de musculação é grátis.</p>
     <div class="hero-ctas">
       <a href="#" data-wa="experimental" class="btn btn-primary" target="_blank" rel="noopener">
-        Quero começar a treinar
+        Agendar aula grátis
         <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
       <a href="#planos" class="btn btn-ghost">Ver planos</a>
     </div>
     <div class="hero-proof">
       <div class="proof-item"><b>7<em>+</em></b><span>modalidades<br>num só lugar</span></div>
-      <div class="proof-item"><b>5h<em>10</em></b><span>abrimos de<br>segunda a sexta</span></div>
-      <div class="proof-item"><b>18<em>,5k</em></b><span>seguidores<br>no Instagram</span></div>
+      <div class="proof-item"><b>R$<em>79,90</em></b><span>/mês na musculação<br>no plano anual</span></div>
+      <div class="proof-item"><b>✓</b><span>aula experimental<br>grátis de musculação</span></div>
     </div>
   </div>
 </section>
@@ -175,69 +183,71 @@
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <h2 class="sec-title reveal" id="plans-title">Um plano pra<br>cada rotina.</h2>
+        <h2 class="sec-title reveal" id="plans-title">Menos que um<br>lanche por dia.</h2>
       </div>
-      <!-- PREENCHER COM A TABELA DA ACADEMIA: nomes dos planos, valores e o que cada um inclui -->
-      <p class="sec-lead reveal">Escolha como quer treinar e a recepção manda os valores atualizados no WhatsApp, sem enrolação.</p>
+            <p class="sec-lead reveal">Preço claro, sem surpresa. Quanto mais tempo você se compromete com você, menos paga por mês.</p>
     </div>
 
     <div class="plan-tabs" id="planTabs" role="tablist" aria-label="Escolha o plano">
-      <button type="button" role="tab" data-plan-i="0">Coletivas</button>
-      <button type="button" role="tab" data-plan-i="1">Boxe</button>
+      <button type="button" role="tab" data-plan-i="0">Aula grátis</button>
+      <button type="button" role="tab" data-plan-i="1">Musculação</button>
       <button type="button" role="tab" data-plan-i="2">Pilates</button>
-      <button type="button" role="tab" data-plan-i="3">Musculação</button>
+      <button type="button" role="tab" data-plan-i="3">Completo</button>
     </div>
     <div class="plans-grid" id="plansGrid">
       <article class="plan reveal">
-        <h3>Aulas coletivas</h3>
-        <div class="price"><strong class="ask">Consulte</strong></div>
-        <span class="per">valores no WhatsApp</span>
+        <span class="tag alt">Comece por aqui</span>
+        <h3>Aula experimental</h3>
+        <div class="price"><strong class="ask">Grátis</strong></div>
+        <span class="per">de musculação</span>
         <ul>
-          <li>Ritbox, funcional, fitdance e jump</li>
-          <li>Turma, música e professor puxando</li>
-          <li>Pra quem não curte treinar sozinho</li>
+          <li>Conheça a maior estrutura do bairro</li>
+          <li>Treine antes de decidir</li>
+          <li>Sem compromisso</li>
         </ul>
-        <a href="#" data-wa="plano" data-plan="de aulas coletivas" class="btn btn-primary" target="_blank" rel="noopener">Quero saber o valor</a>
+        <a href="#" data-wa="experimental" class="btn btn-primary" target="_blank" rel="noopener">Agendar aula grátis</a>
       </article>
 
       <article class="plan reveal">
-        <span class="tag alt">Luta</span>
-        <h3>Boxe</h3>
-        <div class="price"><strong class="ask">Consulte</strong></div>
-        <span class="per">valores no WhatsApp</span>
+        <h3>Musculação</h3>
+        <div class="price"><small>R$</small><strong>79,90</strong></div>
+        <span class="per">por mês no plano anual</span>
+        <span class="equiv">Semestral R$89,90/mês · Mensal R$99,90</span>
         <ul>
-          <li>Técnica, explosão e fôlego</li>
-          <li>Ótimo pra desestressar</li>
-          <li>Do zero ao avançado</li>
+          <li>A maior estrutura do bairro</li>
+          <li>Seg a sex das 5h10 às 22h</li>
+          <li>Sábado e domingo pela manhã</li>
         </ul>
-        <a href="#" data-wa="plano" data-plan="de boxe" class="btn btn-primary" target="_blank" rel="noopener">Quero saber o valor</a>
+        <a href="#" data-wa="plano" data-plan="de musculação" class="btn btn-primary" target="_blank" rel="noopener">Quero a musculação</a>
       </article>
 
       <article class="plan reveal">
         <h3>Pilates</h3>
-        <div class="price"><strong class="ask">Consulte</strong></div>
-        <span class="per">valores no WhatsApp</span>
+        <div class="price"><small>R$</small><strong>170</strong></div>
+        <span class="per">2x na semana</span>
+        <span class="equiv">3x R$200 · 4x R$250 · 5x R$300</span>
         <ul>
           <li>Postura, alongamento e força</li>
           <li>Cuidado com a coluna</li>
-          <li>Movimento com controle</li>
+          <li>Escolha quantas vezes por semana</li>
         </ul>
-        <a href="#" data-wa="plano" data-plan="de pilates" class="btn btn-primary" target="_blank" rel="noopener">Quero saber o valor</a>
+        <a href="#" data-wa="plano" data-plan="de pilates" class="btn btn-primary" target="_blank" rel="noopener">Quero fazer pilates</a>
       </article>
 
       <article class="plan featured reveal">
-        <span class="tag">A base de tudo</span>
-        <h3>Musculação</h3>
-        <div class="price"><strong class="ask">Consulte</strong></div>
-        <span class="per">valores no WhatsApp</span>
+        <span class="tag">Mais completo</span>
+        <h3>Completo</h3>
+        <div class="price"><small>R$</small><strong>119,90</strong></div>
+        <span class="per">por mês no plano anual</span>
+        <span class="equiv">Semestral R$129,90/mês · Mensal R$139,90</span>
         <ul>
-          <li>A maior estrutura do bairro</li>
-          <li>De segunda a sexta, das 5h10 às 22h</li>
-          <li>Sábado e domingo pela manhã</li>
-          <li>Força, definição e disposição</li>
+          <li>Musculação + aulas coletivas</li>
+          <li>Troca de treino sem trocar de academia</li>
+          <li>O treino nunca fica igual</li>
+          <li>Quanto mais tempo, menos você paga</li>
         </ul>
-        <a href="#" data-wa="plano" data-plan="de musculação" class="btn btn-primary" target="_blank" rel="noopener">
-          Quero treinar musculação
+        <a href="#" data-wa="plano" data-plan="Completo (musculação + coletivas)" class="btn btn-primary" target="_blank" rel="noopener">
+          Quero o plano completo
           <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
       </article>
@@ -367,12 +377,12 @@
 <section class="cta" aria-labelledby="cta-title">
   <div class="wrap">
     <h2 id="cta-title" class="reveal">A segunda-feira<br><span class="outline">é hoje.</span></h2>
-    <p class="reveal">Toda vez que você adia, o resultado também adia. Mande um “oi” no WhatsApp, escolha sua modalidade e comece essa semana.</p>
+    <p class="reveal">Toda vez que você adia, o resultado também adia. Mande um “oi” no WhatsApp, agende sua aula grátis de musculação e comece essa semana.</p>
     <a href="#" data-wa="experimental" class="btn btn-primary reveal" target="_blank" rel="noopener">
-      Quero começar essa semana
+      Agendar aula grátis
       <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </a>
-    <small class="reveal">Atendimento direto com a recepção, sem compromisso.</small>
+    <small class="reveal">Resposta rápida e sem compromisso.</small>
   </div>
 </section>
 
@@ -444,7 +454,7 @@
 
 <a href="#" data-wa="experimental" class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
   <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
-  <span class="wa-label">Falar no WhatsApp</span>
+  <span class="wa-label">Agendar aula grátis</span>
 </a>
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>

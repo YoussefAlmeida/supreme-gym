@@ -26,9 +26,9 @@
       { titulo: "Boxe", sub: "Técnica, explosão e cabeça leve", img: "img/danca-luta.jpg",
         desc: "Aprenda a lutar, ganhe fôlego e descarregue o estresse do dia no saco de pancada.",
         tags: ["Luta", "Fôlego", "Desestressar"] },
-      { titulo: "Conheça a Supreme", sub: "Musculação, lutas, dança e pilates", destaque: ["Tudo num", "só lugar"],
-        desc: "Musculação, pilates, ritbox, funcional, boxe, fitdance e jump sem trocar de academia. Chame no WhatsApp e venha conhecer a estrutura.",
-        tags: ["7 modalidades", "Conceição", "Atendimento pelo WhatsApp"] },
+      { titulo: "Aula experimental", sub: "Conheça antes de decidir", destaque: ["Sua 1ª aula", "é grátis"],
+        desc: "Venha treinar musculação com a gente uma vez, sem pagar nada. Conheça a estrutura, os professores e o clima antes de decidir.",
+        tags: ["Sem compromisso", "Agendamento pelo WhatsApp"] },
       { titulo: "Pilates", sub: "Postura, alongamento e força", img: "img/pilates.jpg",
         desc: "Fortaleça o corpo com controle, cuide da coluna e melhore a postura e a flexibilidade.",
         tags: ["Postura", "Flexibilidade", "Coluna"] },
@@ -228,8 +228,8 @@
   /* ---------- WhatsApp links (mensagens pré-preenchidas) ---------- */
   const WA_NUMBER = SITE.whatsapp;
   const MSG = {
-    experimental: "Olá, Supreme Gym! Vi o site e quero começar a treinar. Pode me passar os planos? 💪",
-    plano: (p) => `Olá, Supreme Gym! Vi o site e quero saber os valores do plano ${p}.`,
+    experimental: "Olá, Supreme Gym! Vi o site e quero agendar minha aula experimental grátis de musculação. 💪",
+    plano: (p) => `Olá, Supreme Gym! Vi o site e quero me matricular no plano ${p}. Como faço?`,
     servico: (sv) => `Olá, Supreme Gym! Vi o site e tenho interesse em ${sv}. Quais os horários e valores?`
   };
   document.querySelectorAll("[data-wa]").forEach((el) => {
