@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Supreme Gym | Academia no Conceição, Feira de Santana</title>
+<meta name="claude:search" content="Landing page de uma academia de bairro em Feira de Santana com modalidades em carrossel, planos, equipe, Instagram, eventos, mapa e botões de WhatsApp. Visual escuro azul-marinho com verde-limão, títulos grandes em caixa alta e animações de rolagem. Site de academia focado em matrícula.">
+<meta name="description" content="Musculação, pilates, ritbox, funcional, boxe, fitdance e jump num lugar só. Conceição, Feira de Santana. Aberta das 5h10 às 22h. Fale com a recepção no WhatsApp.">
+<meta name="theme-color" content="#111327">
+<link rel="canonical" href="https://supremegym.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Supreme Gym Academia">
+<meta property="og:url" content="https://supremegym.vercel.app/">
+<meta property="og:title" content="Supreme Gym | A maior estrutura do bairro">
+<meta property="og:description" content="7 modalidades num lugar só, no Conceição, Feira de Santana. Aberta das 5h10 às 22h.">
+<meta property="og:image" content="https://supremegym.vercel.app/og.jpg?v=3">
+<meta property="og:image:secure_url" content="https://supremegym.vercel.app/og.jpg?v=3">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Supreme Gym: a maior estrutura do bairro. 7 modalidades no Conceição, Feira de Santana.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Supreme Gym | A maior estrutura do bairro">
+<meta name="twitter:description" content="Musculação, pilates, lutas e dança num lugar só, no Conceição.">
+<meta name="twitter:image" content="https://supremegym.vercel.app/og.jpg?v=3">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com https://*.supabase.co https://static.keepo.io; frame-src https://www.google.com https://www.instagram.com; connect-src 'self' https://*.supabase.co">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="preload" as="image" href="logo-supreme.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!--
+  ============================================================
+  SUPREME GYM — Landing page
+  Desenvolvido por ForYou
+  ------------------------------------------------------------
+  COMO EDITAR:
+  Todo o conteúdo editável (serviços, equipe, posts do Instagram e
+  eventos) fica no bloco "const SITE" no início do <script>, no fim
+  deste arquivo. Fotos: salve na pasta /img e use "img/nome.jpg".
+  ============================================================
+-->
+
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ExerciseGym",
+ "name": "Supreme Gym Academia",
+ "url": "https://supremegym.vercel.app/",
+ "image": "https://supremegym.vercel.app/og.jpg",
+ "logo": "https://supremegym.vercel.app/logo-supreme.png",
+ "description": "Musculação, pilates, ritbox, funcional, boxe, fitdance e jump no Conceição, em Feira de Santana.",
+ "telephone": "+55 75 99203-2826",
+ "paymentAccepted": "Pagamento por aproximação, Apple Pay",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "Rua Calamar, 1547",
+  "addressLocality": "Feira de Santana",
+  "addressRegion": "BA",
+  "postalCode": "44065-452",
+  "addressCountry": "BR"
+ },
+ "openingHoursSpecification": [
+  { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "05:10", "closes": "22:00" },
+  { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:00", "closes": "12:00" },
+  { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "08:00", "closes": "12:00" }
+ ],
+ "sameAs": ["https://www.instagram.com/ssupremegym/"]
+}
+</script>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#topo" class="logo" id="logo" aria-label="Supreme Gym — início">
+      <!-- LOGO ORIGINAL (embutida) -->
+      <img src="logo-supreme.png" alt="Supreme Gym Academia" width="58" height="58">
+      <span class="wordmark">SUPREME<b>GYM</b></span>
+    </a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#modalidades">Modalidades</a>
+      <a href="#planos">Planos</a>
+      <a href="#equipe">Equipe</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#local">Localização</a>
+    </nav>
+    <a href="#" data-wa="experimental" class="btn btn-primary btn-desk" target="_blank" rel="noopener">Quero começar</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <a href="#modalidades">Modalidades</a>
+  <a href="#planos">Planos</a>
+  <a href="#equipe">Equipe</a>
+  <a href="#instagram">Instagram</a>
+  <a href="#eventos">Eventos</a>
+  <a href="#local">Localização</a>
+  <a href="#" data-wa="experimental" class="btn btn-primary" target="_blank" rel="noopener">Quero começar a treinar</a>
+</div>
+
+<main id="topo">
+
+<!-- ================= HERO ================= -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-media">
+    <!-- TROCAR FOTO: foto provisória do Instagram. Trocar por foto do ensaio (horizontal, 2400px) -->
+    <img src="img/estrutura.jpg" alt="" fetchpriority="high">
+  </div>
+  <div class="hero-slash"></div><div class="hero-slash s2"></div><div class="hero-slash s3"></div>
+
+  <div class="wrap hero-content">
+    <h1 id="hero-title">
+      <span class="line"><span>A maior</span></span>
+      <span class="line"><span class="outline">estrutura</span></span>
+      <span class="line"><span class="accent">do bairro.</span></span>
+    </h1>
+    <p class="hero-sub">Musculação, pilates, ritbox, funcional, boxe, fitdance e jump <strong>num lugar só.</strong><br>Aberta das 5h10 às 22h, pra caber na sua rotina.</p>
+    <div class="hero-ctas">
+      <a href="#" data-wa="experimental" class="btn btn-primary" target="_blank" rel="noopener">
+        Quero começar a treinar
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="#planos" class="btn btn-ghost">Ver planos</a>
+    </div>
+    <div class="hero-proof">
+      <div class="proof-item"><b>7<em>+</em></b><span>modalidades<br>num só lugar</span></div>
+      <div class="proof-item"><b>5h<em>10</em></b><span>abrimos de<br>segunda a sexta</span></div>
+      <div class="proof-item"><b>18<em>,5k</em></b><span>seguidores<br>no Instagram</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Musculação</span><span>Pilates</span><span>Ritbox</span><span>Funcional</span><span>Boxe</span><span>Fitdance</span><span>Jump</span>
+    <span>Musculação</span><span>Pilates</span><span>Ritbox</span><span>Funcional</span><span>Boxe</span><span>Fitdance</span><span>Jump</span>
+  </div>
+</div>
+
+<!-- ================= SERVIÇOS ================= -->
+<section class="section" id="modalidades" aria-labelledby="mod-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title reveal" id="mod-title">Escolha como<br>treinar hoje.</h2>
+      </div>
+      <p class="sec-lead reveal">Cansou de começar e parar? Aqui você alterna entre ferro, luta, dança e pilates sem trocar de academia, e o treino nunca fica igual.</p>
+    </div>
+
+    <div class="deck-wrap reveal">
+      <div class="deck-head">
+        <button class="deck-btn" id="deckPrev" aria-label="Serviço anterior"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <button class="deck-btn" id="deckNext" aria-label="Próximo serviço"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+      <div class="deck" id="deck" tabindex="0" role="region" aria-roledescription="carrossel" aria-label="Modalidades da Supreme Gym — use as setas do teclado">
+      </div>
+      <div class="deck-caption" id="deckCaption" aria-live="polite"></div>
+      <div class="deck-dots" id="deckDots"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= PLANOS ================= -->
+<section class="section plans" id="planos" aria-labelledby="plans-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title reveal" id="plans-title">Um plano pra<br>cada rotina.</h2>
+      </div>
+      <!-- PREENCHER COM A TABELA DA ACADEMIA: nomes dos planos, valores e o que cada um inclui -->
+      <p class="sec-lead reveal">Escolha como quer treinar e a recepção manda os valores atualizados no WhatsApp, sem enrolação.</p>
+    </div>
+
+    <div class="plan-tabs" id="planTabs" role="tablist" aria-label="Escolha o plano">
+      <button type="button" role="tab" data-plan-i="0">Coletivas</button>
+      <button type="button" role="tab" data-plan-i="1">Boxe</button>
+      <button type="button" role="tab" data-plan-i="2">Pilates</button>
+      <button type="button" role="tab" data-plan-i="3">Musculação</button>
+    </div>
+    <div class="plans-grid" id="plansGrid">
+      <article class="plan reveal">
+        <h3>Aulas coletivas</h3>
+        <div class="price"><strong class="ask">Consulte</strong></div>
+        <span class="per">valores no WhatsApp</span>
+        <ul>
+          <li>Ritbox, funcional, fitdance e jump</li>
+          <li>Turma, música e professor puxando</li>
+          <li>Pra quem não curte treinar sozinho</li>
+        </ul>
+        <a href="#" data-wa="plano" data-plan="de aulas coletivas" class="btn btn-primary" target="_blank" rel="noopener">Quero saber o valor</a>
+      </article>
+
+      <article class="plan reveal">
+        <span class="tag alt">Luta</span>
+        <h3>Boxe</h3>
+        <div class="price"><strong class="ask">Consulte</strong></div>
+        <span class="per">valores no WhatsApp</span>
+        <ul>
+          <li>Técnica, explosão e fôlego</li>
+          <li>Ótimo pra desestressar</li>
+          <li>Do zero ao avançado</li>
+        </ul>
+        <a href="#" data-wa="plano" data-plan="de boxe" class="btn btn-primary" target="_blank" rel="noopener">Quero saber o valor</a>
+      </article>
+
+      <article class="plan reveal">
+        <h3>Pilates</h3>
+        <div class="price"><strong class="ask">Consulte</strong></div>
+        <span class="per">valores no WhatsApp</span>
+        <ul>
+          <li>Postura, alongamento e força</li>
+          <li>Cuidado com a coluna</li>
+          <li>Movimento com controle</li>
+        </ul>
+        <a href="#" data-wa="plano" data-plan="de pilates" class="btn btn-primary" target="_blank" rel="noopener">Quero saber o valor</a>
+      </article>
+
+      <article class="plan featured reveal">
+        <span class="tag">A base de tudo</span>
+        <h3>Musculação</h3>
+        <div class="price"><strong class="ask">Consulte</strong></div>
+        <span class="per">valores no WhatsApp</span>
+        <ul>
+          <li>A maior estrutura do bairro</li>
+          <li>De segunda a sexta, das 5h10 às 22h</li>
+          <li>Sábado e domingo pela manhã</li>
+          <li>Força, definição e disposição</li>
+        </ul>
+        <a href="#" data-wa="plano" data-plan="de musculação" class="btn btn-primary" target="_blank" rel="noopener">
+          Quero treinar musculação
+          <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= DEPOIMENTOS ================= -->
+<section class="section depo" id="depoimentos" aria-labelledby="depo-title" hidden>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title" id="depo-title">Quem treina, fala.</h2>
+      <p class="sec-lead" id="depoNota"></p>
+    </div>
+  </div>
+  <div class="rail depo-rail" id="depoRail" aria-label="Depoimentos de alunos, arraste para o lado"></div>
+</section>
+
+<!-- ================= EQUIPE ================= -->
+<section class="section" id="equipe" aria-labelledby="team-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title reveal" id="team-title">Gente que acolhe<br>de verdade.</h2>
+      </div>
+      <div class="rail-head reveal" style="order:3">
+        <button class="deck-btn" data-rail="teamRail" data-dir="-1" aria-label="Anterior"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <button class="deck-btn" data-rail="teamRail" data-dir="1" aria-label="Próximo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+      <p class="sec-lead reveal">Os professores que vão te acompanhar na musculação, no pilates, nas lutas e nas aulas de dança.</p>
+    </div>
+
+  </div>
+  <div class="rail reveal" id="teamRail" aria-label="Equipe Supreme Gym — arraste para o lado">
+  </div>
+  <div class="rail-progress" aria-hidden="true"><span id="teamProgress"></span></div>
+</section>
+
+<!-- ================= INSTAGRAM ================= -->
+<section class="section insta" id="instagram" aria-labelledby="ig-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title reveal" id="ig-title">A rotina da<br>Supreme.</h2>
+      </div>
+      <p class="sec-lead reveal">Mais de 18,5 mil pessoas acompanham os treinos, as aulas e os bastidores por lá. Siga e acompanhe de perto.</p>
+    </div>
+
+    <div class="ig-head reveal">
+      <div class="ig-profile">
+        <div class="ig-avatar"><div><img src="logo-supreme.png" alt="" width="60" height="60"></div></div>
+        <div><h3>@ssupremegym</h3><p>18,5 mil seguidores · Conceição, Feira de Santana</p></div>
+      </div>
+      <a href="https://www.instagram.com/ssupremegym/" class="btn btn-ig" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
+        Seguir no Instagram
+      </a>
+    </div>
+
+    <div class="ig-grid" id="igGrid"></div>
+  </div>
+</section>
+
+<!-- ================= EVENTOS ================= -->
+<section class="section" id="eventos" aria-labelledby="ev-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title reveal" id="ev-title">Treino também<br>é encontro.</h2>
+      </div>
+      <p class="sec-lead reveal">Aulões, desafios e ações especiais pra você treinar com a galera e se manter no foco. Os próximos aparecem aqui.</p>
+    </div>
+    <div id="evFeature"></div>
+    <div class="ev-list" id="evList"></div>
+  </div>
+</section>
+
+<!-- ================= LOCALIZAÇÃO ================= -->
+<section class="section" id="local" aria-labelledby="loc-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title reveal" id="loc-title">Bem no<br>Conceição.</h2>
+      </div>
+      <p class="sec-lead reveal">Abre às 5h10 e fecha às 22h, direto: dá pra treinar antes do trabalho, no almoço ou depois.</p>
+    </div>
+
+    <div class="location-grid">
+      <div class="loc-card reveal">
+        <div class="loc-row">
+          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.1 7-12a7 7 0 10-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+          <div><h4>Endereço</h4><p>Rua Calamar, 1547<br>Conceição, Feira de Santana, BA</p></div>
+        </div>
+        <div class="loc-row">
+          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <div>
+            <h4>Horário</h4>
+            <div class="hours"><span>Segunda a sexta</span><span>5h10 às 22h</span><span>Sábado</span><span>7h às 12h</span><span>Domingo</span><span>8h às 12h</span></div>
+          </div>
+        </div>
+        <div class="loc-row">
+          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></span>
+          <div><h4>WhatsApp</h4><p>(75) 99203-2826</p></div>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Supreme+Gym+Rua+Calamar+1547+Concei%C3%A7%C3%A3o+Feira+de+Santana+BA" class="btn btn-primary" target="_blank" rel="noopener" style="align-self:flex-start">
+          Traçar rota
+          <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="map reveal" id="mapBox">
+        <div class="map-ph">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s7-6.1 7-12a7 7 0 10-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          <p><b>Supreme Gym Academia</b><br>Rua Calamar,&nbsp;1547, Conceição</p>
+          <div class="map-acts">
+            <button type="button" class="btn btn-primary" id="mapLoad" data-src="https://www.google.com/maps?q=Rua+Calamar,+1547+-+Concei%C3%A7%C3%A3o,+Feira+de+Santana+-+BA,+44065-452&amp;output=embed">Ver mapa aqui</button>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Supreme+Gym+Rua+Calamar+1547+Concei%C3%A7%C3%A3o+Feira+de+Santana+BA" target="_blank" rel="noopener">Abrir no Google Maps</a>
+          </div>
+          <small>O mapa é do Google e só carrega quando você toca.</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA FINAL ================= -->
+<section class="cta" aria-labelledby="cta-title">
+  <div class="wrap">
+    <h2 id="cta-title" class="reveal">A segunda-feira<br><span class="outline">é hoje.</span></h2>
+    <p class="reveal">Toda vez que você adia, o resultado também adia. Mande um “oi” no WhatsApp, escolha sua modalidade e comece essa semana.</p>
+    <a href="#" data-wa="experimental" class="btn btn-primary reveal" target="_blank" rel="noopener">
+      Quero começar essa semana
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+    <small class="reveal">Atendimento direto com a recepção, sem compromisso.</small>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-col foot-about">
+      <img class="foot-logo" src="logo-supreme.png" alt="Supreme Gym Academia" width="84" height="84" loading="lazy">
+      <p>A academia mais completa do bairro: musculação, pilates, lutas e dança no Conceição.</p>
+      <a class="g-badge" href="https://www.instagram.com/ssupremegym/" target="_blank" rel="noopener" aria-label="Supreme Gym no Instagram, 18,5 mil seguidores">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
+        <span><b>18,5 mil</b><small>seguidores no Instagram</small></span>
+      </a>
+    </div>
+    <div class="foot-col">
+      <h3>Contato</h3>
+      <ul class="foot-list">
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Supreme+Gym+Rua+Calamar+1547+Concei%C3%A7%C3%A3o+Feira+de+Santana+BA" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.1 7-12a7 7 0 10-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Rua Calamar,&nbsp;1547<br>Conceição, Feira de Santana, BA</span></a></li>
+        <li><a href="#" data-wa="experimental" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2z"/></svg><span>(75) 99203-2826</span></a></li>
+        <li><a href="https://www.instagram.com/ssupremegym/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg><span>@ssupremegym</span></a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h3>Horário</h3>
+      <dl class="foot-hours">
+        <dt>Segunda a sexta</dt><dd>5h10 às 22h</dd>
+        <dt>Sábado</dt><dd>7h às 12h</dd>
+        <dt>Domingo</dt><dd>8h às 12h</dd>
+      </dl>
+    </div>
+    <nav class="foot-col" aria-label="Rodapé">
+      <h3>Navegue</h3>
+      <ul class="foot-links">
+        <li><a href="#modalidades">Modalidades</a></li>
+        <li><a href="#planos">Planos</a></li>
+        <li><a href="#equipe">Equipe</a></li>
+        <li><a href="#eventos">Eventos</a></li>
+        <li><a href="#local">Localização</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© <span id="year"></span> Supreme Gym Academia. Todos os direitos reservados.</span>
+    <a class="foot-legal" href="/politica-de-privacidade">Política de Privacidade</a>
+    <span class="credit">Desenvolvido por <a href="#">ForYou</a></span>
+  </div>
+</footer>
+
+<div class="reel-box" id="reelBox" role="dialog" aria-modal="true" aria-label="Vídeo do Instagram" aria-hidden="true">
+  <div class="reel-backdrop" data-reel-close></div>
+  <div class="reel-card">
+    <button type="button" class="reel-x" data-reel-close aria-label="Fechar vídeo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="reel-frame" id="reelFrame"></div>
+    <div class="reel-acts">
+      <a class="btn btn-ig" href="https://www.instagram.com/ssupremegym/" target="_blank" rel="noopener">Seguir no Instagram</a>
+      <a class="reel-link" id="reelOpen" href="#" target="_blank" rel="noopener">Abrir no Instagram</a>
+    </div>
+  </div>
+</div>
+
+<div class="insc-modal" id="inscModal" role="dialog" aria-modal="true" aria-labelledby="inscTitle" aria-hidden="true">
+  <div class="insc-backdrop" data-insc-close></div>
+  <div class="insc-card">
+    <button type="button" class="insc-x" data-insc-close aria-label="Fechar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div id="inscBody"></div>
+  </div>
+</div>
+
+<a href="#" data-wa="experimental" class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
+  <span class="wa-label">Falar no WhatsApp</span>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
